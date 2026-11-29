@@ -12,7 +12,7 @@ I ship tiny dev tools and post the real numbers — even when it's $0.
 
 **Things I built** (free, MIT, Python stdlib)
 
-- [link-preview-check](https://github.com/penny24x7/link-preview-check) — GitHub Action: fail the deploy if your page won't show a large card on X / Slack / Discord
+- [link-preview-check](https://github.com/penny24x7/link-preview-check) — GitHub Action: fail the deploy if your page won't show a large card on X / Slack / Discord ([Marketplace](https://github.com/marketplace/actions/link-preview-check))
 - [miniapp-embed-check](https://github.com/penny24x7/miniapp-embed-check) — will your Farcaster mini app render as a card with a launch button?
 - [x402-link-preview](https://github.com/penny24x7/x402-link-preview) — two pay-per-call x402 APIs (web page → Markdown, link-preview check)
 
